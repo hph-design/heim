@@ -1,12 +1,14 @@
+2052|Sudurstreymoy/Torshavn/Undir_Graasteini_61/01.JPG|new|undir Gráasteini 61|Tórshavn|168|302|4|2|2000|4995000|||við tilmelding týsdagin 8. desember
+2047|Suduroy/matr_16a_hvalba/01.JPG|bid|matr.nr. 16a Hvalba|Hvalba|0|2206|0|0|0|175000|225000|03-12-2026 kl. 13:30|
+2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG|price|Skákið 2|Rituvík|260|622|3|2|1984|3250000|||
+2000|Sudurstreymoy/Kaldbak/Matr.nr._49q_Kaldbak/01.jpg|bid|Matr.nr. 49q Kaldbak|Kaldbak|0|432|0|0|0|1100000|1100000|03-12-2026 kl. 12:00|
 2043|Eysturoy/Eysturi_i_Tuni_9_Eidi/01.JPG|bid|Eysturi í Túni 9|Eiði|136|69|2|3|1890|1795000|1600000|02-12-2026 kl. 14:30|
 2044|Eysturoy/Selvindisvegur_9_Strendur/01.JPG|bid|Selvindisvegur 9|Strendur|146|432|2|3|1926|1895000|2125000|02-12-2026 kl. 14:00|
-2000|Sudurstreymoy/Kaldbak/Matr.nr._49q_Kaldbak/01.jpg|bid|Matr.nr. 49q Kaldbak|Kaldbak|0|432|0|0|0|1100000|1000000|02-12-2026 kl. 11:30|
-2047|Suduroy/matr_16a_hvalba/01.JPG|bid|matr.nr. 16a Hvalba|Hvalba|0|2206|0|0|0|175000|175000|02-12-2026 kl. 10:00|
 2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|new|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||við tilmelding fríggjadagin 4. desember
 2030|Eysturoy/Hoganesvegur_25_Toftir/01.JPEG|price|Høganesvegur 25|Toftir|313|845|5|3|1977|3100000|||
 2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG|new|í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|||
 2048|Nordoyggjar/Undir_Brunni_47_Klaksvik/01.JPG|new|Undir Brúnni 47|Klaksvík|236|504|3|2|2019|5995000|||við tilmelding 3. desember
-2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|new|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|||við tilmelding týsdagin 1. desember
+2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|new|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|||
 2024|Sudurstreymoy/Torshavn/Flatnagerdi_23_Torshavn/01.JPG|sold|Flatnagerði 23|Tórshavn|226|500|5|2|2000|4995000|||
 2029|Suduroy/I_Heygunum_104_Trongisvagur/01.JPG|sold|Í Heygunum 104|Trongisvágur|164|600|3|2|1968|695000|||
 2038|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_16C_Hoyvik/01.JPG|sold|Karlamagnusarbreyt 16C|Hoyvík|65|0|2|1|2020|2800000|||
@@ -29,7 +31,6 @@
 2022|Sudurstreymoy/Torshavn/Brattabrekka_16_torshavn/01.JPG||Brattabrekka 16|Tórshavn|173|451|6|3|1950|6895000|||
 1952|Suduroy/Bøgøta_26_Sumba/01.JPG||Bøgøta 26|Sumba|169|607|4|2|1960|995000|||
 1789|Nolsoy-og-Hestoy/valagota_23_nolsoy/01.JPG|expired|Válagøta 23|Nólsoy|0|709|0|0|0|395000|350000||
-2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG||Skákið 2|Rituvík|260|622|3|2|1984|3495000|||
 2018|Suduroy/Vagsvegur_113_Vagur/01.JPG||Vágsvegur 113|Vágur|319|858|8|3|1980|2000000|||
 1974|Vagar/Bakkavegur_9_Sorvagur/01.JPG|sold|Bakkavegur 9|Sørvágur|444|676|0|3|1950|850000|||
 1985|Sudurstreymoy/Torshavn/Undir_Kerjum_2/01.JPG||Undir Kerjum 2|Tórshavn|214|1950|2|1|1964|9895000|||
