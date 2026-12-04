@@ -5,11 +5,11 @@
  },
  "betriheim": {
   "ok": true,
-  "count": 43
+  "count": 41
  },
  "skyn": {
   "ok": true,
-  "count": 55
+  "count": 58
  },
  "ogn": {
   "ok": true,
@@ -17,6 +17,6 @@
  },
  "skift": {
   "ok": true,
-  "count": 16
+  "count": 15
  }
 }
