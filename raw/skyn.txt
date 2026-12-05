@@ -1,7 +1,7 @@
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg|new|Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
 2054|Sudurstreymoy/kirkjubour/Ovarivegur_16_Kirkjubøur/02.JPG|new|Ovarivegur 16|Kirkjubøur|254|5500|5|3|1976|6000000|||Við tilmelding hósdagin 10. desember
 2053|Eysturoy/Agnid_15_Nes/01.JPG|new|Agnið 15|Nes|82|0|2|1|2026|2800000|||Við tilmelding hósdagin 10. desember
-2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|bid|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|3500000|08-12-2026 kl. 10:00|við tilmelding fríggjadagin 4. desember
+2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|bid|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|3500000|08-12-2026 kl. 10:00|
 2051|Nordstreymoy/A_Heygnum_5_Kvivik/01.JPG|new|Á Heygnum 5|Kvívík|277|531|5|2|2004|3690000|||við tilmelding hósdagin 10. desember
 2043|Eysturoy/Eysturi_i_Tuni_9_Eidi/01.JPG|bid|Eysturi í Túni 9|Eiði|136|69|2|3|1890|1795000|1750000|07-12-2026 kl. 12:00|
 2044|Eysturoy/Selvindisvegur_9_Strendur/01.JPG|sold|Selvindisvegur 9|Strendur|146|432|2|3|1926|1895000|||
