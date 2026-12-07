@@ -1,7 +1,7 @@
+Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|6.050.000|1|09/12 kl. 16:00|0|
 Streymoy suður|Sethús|2026/10/dji_fly_20261016_122536_931_1792150144806_photo-800x450.jpg|argjabodagota-24-argir/|1968|Argjaboðagøta 24|Argir|3|237|220|0|0||3.995.000||0||0|1
 Streymoy suður|Sethús|2025/08/01-3-800x450.jpg|eystan-heyg-17-2/|1970|Eystan Heyg 17|Tórshavn|5|344|257|0|0||5.495.000||0||0|1
 Streymoy suður|Íbúð|2026/11/01-1-800x450.jpg|karlamagnusarbreyt-29-3-2/|2020|Karlamagnusarbreyt 29 3.2|Hoyvík|2||91|1|0||4.200.000||0||0|
-Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|5.900.000|1|07/12 kl. 16:00|0|
 ||2026/11/a-1-2-800x591.jpg|ovara-gerdisbrekka-11-sorvagur/|2004|Ovara Gerðisbrekka 11|Sørvágur|7|643|307|1|0||3.475.000||0||0|
 Streymoy suður|Sethús|2026/10/01-2-800x450.jpg|vid-myllutjorn-22/|2014|við Myllutjørn 22|Hoyvík|4|213|110|0|0||4.695.000||0||0|1
 Streymoy suður|Sethús|2026/11/02-1-800x450.jpg|j-c-svabos-gota-52/|2026|J.C. Svabos gøta 52|Tórshavn|5|250|150|0|0||4.500.000||0||0|
@@ -12,7 +12,6 @@ Eysturoy|Grundstykki|2026/11/a01-1-800x450.jpg|innandalsvegur-61/|2024|Innandals
 Eysturoy|Íbúð|2026/10/01-3-800x450.jpg|leitisvegur-70d-saltangara/|2026|Leitisvegur 70D|Saltangará|2||89|0|0||3.595.000||0||0|
 Streymoy suður|Íbúð|2026/09/01-800x450.jpg|undir-kongavarda-23/|2009|undir Kongavarða 23 1hm|Argir|1 (2)||83|0|0||3.795.000||0||0|
 Streymoy suður|Sethús|2026/10/01-800x450.jpg|millum-gilja-133/|1988|Millum Gilja 133|Hoyvík|4|500|212|0|0||5.495.000||0||0|
-Streymoy norð|Vinnubygningur|2026/10/a01-5-800x450.jpg|bakkavegur-41/|Uml. 1900|Bakkavegur 41|Vestmanna||277|Uml. 400|0|0||4.500.000||0||0|
 Streymoy suður|Íbúð|2026/10/a01-4-800x450.jpg|ingibjargargota-4a/|2021|Ingibjargargøta 4A|Hoyvík|3|439|92|0|0||4.200.000||0||0|
 Suðuroy|Sethús|2025/11/a01-2-800x450.jpg|sjogota-24/|1968|Sjógøta 24|Tvøroyri|5|242|270|0|0||1.800.000||0||0|
 Streymoy suður|Íbúð|2026/10/a-1-4-800x450.jpg|ingibjargargota-6a/|2018|Ingibjargargøta 6A|Hoyvík|2||83|0|0||4.100.000||0||0|
