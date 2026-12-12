@@ -1,5 +1,6 @@
+Streymoy suður|Sethús|2026/10/01-800x450.jpg|millum-gilja-133/|1988|Millum Gilja 133|Hoyvík|4|500|212|0|1||5.495.000||0||0|
 Streymoy norð|Sethús|2026/11/a-1-800x450.jpg|heygatun-5/|1750 (2021-2024)|Heygatún 5|Vestmanna|2|111|117|0|0||2.295.000|1.800.000|1|16/12 kl. 12:00|0|
-Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|6.200.000|1|11/12 kl. 15:00|0|
+Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|6.300.000|1|15/12 kl. 15:00|0|
 Eysturoy|Vinnubygningur|2026/12/05-800x450.jpg|ennivegur-38/|1948|Ennivegur 38|Fuglafjørður||346 + 451|600|1|0||4.000.000||0||0|
 Streymoy suður|Sethús|2026/10/dji_fly_20261016_122536_931_1792150144806_photo-800x450.jpg|argjabodagota-24-argir/|1968|Argjaboðagøta 24|Argir|3|237|220|0|0||3.995.000||0||0|1
 Streymoy suður|Sethús|2025/08/01-3-800x450.jpg|eystan-heyg-17-2/|1970|Eystan Heyg 17|Tórshavn|5|344|257|0|0||5.495.000||0||0|1
@@ -12,7 +13,6 @@ Streymoy suður|Tvíhús|2026/10/e-800x450.jpg|niels-finsens-gota-47-torshavn/|1
 Eysturoy|Grundstykki|2026/11/a01-1-800x450.jpg|innandalsvegur-61/|2024|Innandalsvegur 61|Fuglafjørður||712|(380)|0|0||1.500.000||0||0|
 Eysturoy|Íbúð|2026/10/01-3-800x450.jpg|leitisvegur-70d-saltangara/|2026|Leitisvegur 70D|Saltangará|2||89|0|0||3.595.000||0||0|
 Streymoy suður|Íbúð|2026/09/01-800x450.jpg|undir-kongavarda-23/|2009|undir Kongavarða 23 1hm|Argir|1 (2)||83|0|0||3.795.000||0||0|
-Streymoy suður|Sethús|2026/10/01-800x450.jpg|millum-gilja-133/|1988|Millum Gilja 133|Hoyvík|4|500|212|0|0||5.495.000||0||0|
 Streymoy suður|Íbúð|2026/10/a01-4-800x450.jpg|ingibjargargota-4a/|2021|Ingibjargargøta 4A|Hoyvík|3|439|92|0|0||4.200.000||0||0|
 Suðuroy|Sethús|2025/11/a01-2-800x450.jpg|sjogota-24/|1968|Sjógøta 24|Tvøroyri|5|242|270|0|0||1.800.000||0||0|
 Streymoy suður|Íbúð|2026/10/a-1-4-800x450.jpg|ingibjargargota-6a/|2018|Ingibjargargøta 6A|Hoyvík|2||83|0|0||4.100.000||0||0|
