@@ -1,18 +1,19 @@
+2060|Suduroy/matr_nr_177c_Hvalba/01.JPG|bid|Matr.nr. 177c Hvalba|Hvalba|0|240|0|0|0|20000|7000|16-12-2026 kl. 12:00|
+2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|new|Lýðarsvegur 46A|Toftir|126|374|3|2|2026|3300000|||við tilmelding hósdagin 17. desembur
 2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|new|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|||við tilmelding mikudagin 16. desember
 2054|Sudurstreymoy/kirkjubour/Ovarivegur_16_Kirkjubøur/02.JPG|bid|Ovarivegur 16|Kirkjubøur|254|5500|5|3|1976|6000000|6000000|15-12-2026 kl. 14:00|
 2059|Suduroy/matr_nr_211c_Hvalba/01.JPG|bid|Matr.nr. 211c Hvalba|Hvalba|0|3884|0|0|0|120000|120000|15-12-2026 kl. 12:00|
 2058|Suduroy/matr_nr_177a_Hvalba/01.JPG|bid|1/3 av matr.nr. 177a|Hvalba|0|6106|0|0|0|50000|50000|15-12-2026 kl. 12:00|
 2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|sold|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||
 2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|new|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|||við tilmelding mikudagin 16. desembur
-2060|Suduroy/matr_nr_177c_Hvalba/01.JPG|new|Matr.nr. 177c Hvalba|Hvalba|0|240|0|0|0|20000|||
-2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|bid|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|3900000|14-12-2026 kl. 11:00|
+2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|expired|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|3900000||
 2057|Suduroy/Geilin_23_Vagur/01_.JPG|new|Geilin 23|Vágur|0|1053|0|0|0|170000|||
 2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|new|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|||
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg|new|Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
 2053|Eysturoy/Agnid_15_Nes/01.JPG|new|Agnið 15|Nes|82|0|2|1|2026|2800000|||
 2051|Nordstreymoy/A_Heygnum_5_Kvivik/01.JPG|new|Á Heygnum 5|Kvívík|277|531|5|2|2004|3690000|||
-2052|Sudurstreymoy/Torshavn/Undir_Graasteini_61/01.JPG|new|undir Gráasteini 61|Tórshavn|168|302|4|2|2000|4995000|||
-2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG|price|Skákið 2|Rituvík|260|622|3|2|1984|3250000|||
+2052|Sudurstreymoy/Torshavn/Undir_Graasteini_61/01.JPG||undir Gráasteini 61|Tórshavn|168|302|4|2|2000|4995000|||
+2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG||Skákið 2|Rituvík|260|622|3|2|1984|3250000|||
 2030|Eysturoy/Hoganesvegur_25_Toftir/01.JPEG||Høganesvegur 25|Toftir|313|845|5|3|1977|3100000|||
 2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG||í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|||
 2048|Nordoyggjar/Undir_Brunni_47_Klaksvik/01.JPG||Undir Brúnni 47|Klaksvík|236|504|3|2|2019|5995000|||
