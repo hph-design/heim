@@ -166,7 +166,8 @@
 "2026-12-15",
 3300000
 ]
-]
+],
+"soldSeen": "2026-12-16"
 },
 "https://www.meklarin.fo/ogn/eystan-heyg-17-2/": {
 "firstSeen": "2026-11-07",
@@ -454,7 +455,8 @@
 ],
 "img": "https://www.meklarin.fo/wp-content/uploads/2026/03/01-3-800x450.jpg",
 "lastSeen": "2026-12-16",
-"address": "undir Gráasteini 7B"
+"address": "undir Gráasteini 7B",
+"goneSince": "2026-12-16"
 },
 "https://www.meklarin.fo/ogn/matr-nr-62a/": {
 "firstSeen": "2026-11-07",
@@ -2000,7 +2002,8 @@
 ],
 "img": "https://ogn.fo/upload/cache/images/3801-4000/6800ff124b03f0ad878fbbc126e7220b7879df37_w530_h320_fC_ha50_va50_afp1.jpg",
 "lastSeen": "2026-12-16",
-"address": "Økir til íbúðarbygging á Skála til sølu"
+"address": "Økir til íbúðarbygging á Skála til sølu",
+"goneSince": "2026-12-16"
 },
 "https://www.betriheim.fo/heim-til-soelu/skalavegur-337-skala": {
 "firstSeen": "2026-11-09",
@@ -2014,7 +2017,8 @@
 "img": "https://betriheim.cdn.fo/savn/ka2jz3sx/1.jpg?width=400&height=233&rmode=max&quality=50&t=36&s=1qOxoq0Gq5jZjvVvdbxP2ooKSQPMCQSngv7RFZRUD9BnQfKpJvstCr4fpVzgRyegfzRRsUMwhik3bj9oEzi-f1Cp5xnujIcg8eyCHwWFiWiNHKZtb_Ga78_Cr",
 "lastSeen": "2026-12-16",
 "address": "Skálavegur 337",
-"soldSeen": "2026-11-09"
+"soldSeen": "2026-11-09",
+"goneSince": "2026-12-16"
 },
 "https://www.betriheim.fo/heim-til-soelu/vardagoeta-73-torshavn": {
 "firstSeen": "2026-11-09",
@@ -2969,6 +2973,10 @@
 [
 "2026-12-16",
 3850000
+],
+[
+"2026-12-16",
+3900000
 ]
 ]
 },
@@ -3004,6 +3012,10 @@
 [
 "2026-12-16",
 6500000
+],
+[
+"2026-12-16",
+6600000
 ]
 ]
 },
@@ -3063,6 +3075,10 @@
 [
 "2026-12-16",
 3800000
+],
+[
+"2026-12-16",
+3900000
 ]
 ]
 },
@@ -3189,6 +3205,10 @@
 [
 "2026-12-16",
 3350000
+],
+[
+"2026-12-16",
+3475000
 ]
 ]
 },
@@ -3349,6 +3369,10 @@
 [
 "2026-12-15",
 2000000
+],
+[
+"2026-12-16",
+2400000
 ]
 ]
 },
@@ -3474,7 +3498,13 @@
 ],
 "img": "https://www.skyn.fo/admin/public/getimage.ashx?Image=/Files/Images/Ognir/Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG&Width=720&Height=496&Crop=6&format=webp&quality=75",
 "lastSeen": "2026-12-16",
-"address": "Niels Finsens gøta 32"
+"address": "Niels Finsens gøta 32",
+"bids": [
+[
+"2026-12-16",
+10000000
+]
+]
 },
 "https://www.betriheim.fo/heim-til-soelu/streymnesvegur-96-98-streymnes-radhus-4": {
 "firstSeen": "2026-12-09",
@@ -3526,7 +3556,13 @@
 ],
 "img": "https://www.skyn.fo/admin/public/getimage.ashx?Image=/Files/Images/Ognir/Suduroy/Biarvegur_87_Hvalba/01.JPG&Width=720&Height=496&Crop=6&format=webp&quality=75",
 "lastSeen": "2026-12-16",
-"address": "Bíarvegur 87"
+"address": "Bíarvegur 87",
+"bids": [
+[
+"2026-12-16",
+1000000
+]
+]
 },
 "https://www.skyn.fo/default.aspx?id=212&ProductID=PROD2058": {
 "firstSeen": "2026-12-11",
@@ -3564,6 +3600,10 @@
 [
 "2026-12-15",
 7000
+],
+[
+"2026-12-16",
+17000
 ]
 ]
 },
@@ -3611,7 +3651,13 @@
 ],
 "img": "https://www.skyn.fo/admin/public/getimage.ashx?Image=/Files/Images/Ognir/Suduroy/Sevmyri_44_Tvoroyri/01.JPG&Width=720&Height=496&Crop=6&format=webp&quality=75",
 "lastSeen": "2026-12-16",
-"address": "Sevmýri 44"
+"address": "Sevmýri 44",
+"bids": [
+[
+"2026-12-16",
+550000
+]
+]
 },
 "https://www.skift.fo/properties/neystavegur-21-streymnes/": {
 "firstSeen": "2026-12-12",

@@ -1,10 +1,10 @@
+Eysturoy|Íbúð|2026/10/01-3-800x450.jpg|leitisvegur-70d-saltangara/|2026|Leitisvegur 70D|Saltangará|2||89|0|1||3.595.000|3.300.000|0|16/12 kl. 11:00|1|
 Streymoy suður|Sethús|2026/12/01-1-800x450.jpg|purkugerdi-9/|1985|Purkugerði 9|Tórshavn|3|534|168|1|0|17. des. kl. 13:00|4.800.000||0||0|
 Suðuroy|Vinnubygningur|2026/12/a01-800x450.jpg|bryggjan-9/|Uml. 1988 og uml. 1994|Bryggjan 9|Vágur||460|460|1|0||1.500.000||0||0|
-Vágar|Sethús|2026/11/a-1-2-800x591.jpg|ovara-gerdisbrekka-11-sorvagur/|2004|Ovara Gerðisbrekka 11|Sørvágur|7|643|307|0|0||3.475.000|3.350.000|1|17/12 kl. 16:00|0|
-Streymoy suður|Íbúð|2026/11/01-1-800x450.jpg|karlamagnusarbreyt-29-3-2/|2020|Karlamagnusarbreyt 29 2.3|Hoyvík|2||91|0|0||4.200.000|3.850.000|1|17/12 kl. 13:00|0|
-Streymoy norð|Sethús|2026/11/a-1-800x450.jpg|heygatun-5/|1750 (2021-2024)|Heygatún 5|Vestmanna|2|111|117|0|0||2.295.000|1.800.000|1|16/12 kl. 12:00|0|
-Eysturoy|Íbúð|2026/10/01-3-800x450.jpg|leitisvegur-70d-saltangara/|2026|Leitisvegur 70D|Saltangará|2||89|0|0||3.595.000|3.300.000|1|16/12 kl. 11:00|0|
-Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|6.500.000|1|17/12 kl. 12:00|0|
+Vágar|Sethús|2026/11/a-1-2-800x591.jpg|ovara-gerdisbrekka-11-sorvagur/|2004|Ovara Gerðisbrekka 11|Sørvágur|7|643|307|0|0||3.475.000|3.475.000|1|21/12 kl. 10:00|0|
+Streymoy suður|Íbúð|2026/11/01-1-800x450.jpg|karlamagnusarbreyt-29-3-2/|2020|Karlamagnusarbreyt 29 2.3|Hoyvík|2||91|0|0||4.200.000|3.900.000|1|18/12 kl. 14:00|0|
+Streymoy suður|Sethús|2026/11/a01-2-800x450.jpg|tradavegur-9/|1960|Traðavegur 9|Tórshavn|6|400|220|0|0||6.500.000|6.600.000|1|18/12 kl. 16:00|0|
+Streymoy norð|Sethús|2026/11/a-1-800x450.jpg|heygatun-5/|1750 (2021-2024)|Heygatún 5|Vestmanna|2|111|117|0|0||2.295.000|1.800.000|0|16/12 kl. 12:00|1|
 Eysturoy|Vinnubygningur|2026/12/05-800x450.jpg|ennivegur-38/|1948|Ennivegur 38|Fuglafjørður||346 + 451|600|1|0||4.000.000||0||0|
 Streymoy suður|Sethús|2026/10/dji_fly_20261016_122536_931_1792150144806_photo-800x450.jpg|argjabodagota-24-argir/|1968|Argjaboðagøta 24|Argir|3|237|220|0|0||3.995.000||0||0|1
 Streymoy suður|Sethús|2025/08/01-3-800x450.jpg|eystan-heyg-17-2/|1970|Eystan Heyg 17|Tórshavn|5|344|257|0|0||5.495.000||0||0|1
@@ -29,7 +29,6 @@ Suðuroy|Frítíðarogn, Sethús|2026/07/a01-2-800x450.jpg|hvammavegur-20/|1960-
 Vágar|Samanbygd hús|2026/07/01-5-800x450.jpg|a-holmanum-3/|1950`ini|á Hólmanum 3|Miðvágur|4|289|uml. 120|0|0||1.695.000||0||0|
 Norðoyggjar|Sethús|2026/06/01-11-800x450.jpg|millum-gardarnar-6/|2022|Millum Garðarnar 6|Kunoy|2|583|100|0|0||3.995.000||0||0|
 Streymoy suður|Grundstykki|2026/06/01-6-800x450.jpg|norduri-a-heyggi-2a/||Norðuri á Heyggi 2A|Velbastaður||568||0|0||695.000||0||0|
-Streymoy suður|Grundstykki|2026/03/01-3-800x450.jpg|undir-graasteini-7b/||undir Gráasteini 7B|Tórshavn||499||0|0||2.900.000||0||0|
 Suðuroy|Jørð|2026/02/a01-1-800x430.jpg|matr-nr-62a/||Matr.nr. 62a Froðba|Froðba||09 gl. 02 sk.|24.048|0|0||1.000.000||0||0|
 Suðuroy|Grundstykki, Jørð|2026/02/a01-800x435.jpg|792a-b-c-d-e-f/||Matr.nr. 793a-b-c-d-e-f Froðba|Froðba||8.204||0|0||400.000||0||0|
 Streymoy suður|Vinnubygningur|2025/05/DJI_0194-800x533.jpg|trappugota-1/|1950ini|Trappugøta 1|Tórshavn|4|197|374|0|0||||0||0|

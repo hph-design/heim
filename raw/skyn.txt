@@ -1,11 +1,11 @@
+2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|550000|18-12-2026 kl. 14:00|
+2060|Suduroy/matr_nr_177c_Hvalba/01.JPG|bid|Matr.nr. 177c Hvalba|Hvalba|0|240|0|0|0|20000|17000|18-12-2026 kl. 12:00|
+2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1000000|18-12-2026 kl. 10:00|
+2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10000000|18-12-2026 kl. 12:00|
 2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|bid|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|4200000|17-12-2026 kl. 14:00|
-2060|Suduroy/matr_nr_177c_Hvalba/01.JPG|bid|Matr.nr. 177c Hvalba|Hvalba|0|240|0|0|0|20000|7000|16-12-2026 kl. 12:00|
 2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|new|Lýðarsvegur 46A|Toftir|126|374|3|2|2026|3300000|||við tilmelding hósdagin 17. desembur
-2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|new|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|||við tilmelding mikudagin 16. desember
 2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|sold|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||
-2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|new|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|||við tilmelding mikudagin 16. desembur
 2057|Suduroy/Geilin_23_Vagur/01_.JPG|new|Geilin 23|Vágur|0|1053|0|0|0|170000|||
-2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|new|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|||
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg|new|Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
 2053|Eysturoy/Agnid_15_Nes/01.JPG|new|Agnið 15|Nes|82|0|2|1|2026|2800000|||
 2051|Nordstreymoy/A_Heygnum_5_Kvivik/01.JPG|new|Á Heygnum 5|Kvívík|277|531|5|2|2004|3690000|||
