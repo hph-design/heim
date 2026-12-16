@@ -1,15 +1,15 @@
 {
  "meklarin": {
   "ok": true,
-  "count": 54
+  "count": 52
  },
  "betriheim": {
   "ok": true,
-  "count": 42
+  "count": 41
  },
  "skyn": {
   "ok": true,
-  "count": 62
+  "count": 58
  },
  "ogn": {
   "ok": true,
@@ -17,6 +17,6 @@
  },
  "skift": {
   "ok": true,
-  "count": 20
+  "count": 21
  }
 }
