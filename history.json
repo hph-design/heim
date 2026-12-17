@@ -1645,7 +1645,8 @@
 1100000
 ]
 ],
-"soldSeen": "2026-12-04"
+"soldSeen": "2026-12-04",
+"goneSince": "2026-12-17"
 },
 "https://www.skyn.fo/default.aspx?id=212&ProductID=PROD1985": {
 "firstSeen": "2026-11-07",
@@ -2690,7 +2691,8 @@
 ],
 "img": "https://www.skyn.fo/admin/public/getimage.ashx?Image=/Files/Images/Ognir/Eysturoy/Bryggjan_ibud_B3_3_Runavik/01_.png&Width=720&Height=496&Crop=6&format=webp&quality=75",
 "lastSeen": "2026-12-17",
-"address": "Bryggjan, íbúð B3.3"
+"address": "Bryggjan, íbúð B3.3",
+"soldSeen": "2026-12-17"
 },
 "https://www.skyn.fo/default.aspx?id=212&ProductID=PROD2042": {
 "firstSeen": "2026-11-16",
@@ -3167,7 +3169,8 @@
 "2026-12-16",
 4200000
 ]
-]
+],
+"soldSeen": "2026-12-17"
 },
 "https://www.betriheim.fo/heim-til-soelu/glyvravegur-27-glyvrar": {
 "firstSeen": "2026-11-26",
@@ -3520,6 +3523,10 @@
 [
 "2026-12-16",
 10000000
+],
+[
+"2026-12-17",
+10100000
 ]
 ]
 },
@@ -3578,6 +3585,10 @@
 [
 "2026-12-16",
 1000000
+],
+[
+"2026-12-17",
+1150000
 ]
 ]
 },
@@ -3621,6 +3632,10 @@
 [
 "2026-12-16",
 17000
+],
+[
+"2026-12-17",
+27000
 ]
 ]
 },
@@ -3673,6 +3688,10 @@
 [
 "2026-12-16",
 550000
+],
+[
+"2026-12-17",
+600000
 ]
 ]
 },
@@ -3779,5 +3798,18 @@
 "img": "https://www.skift.fo/wp-content/uploads/2026/12/01.jpg",
 "lastSeen": "2026-12-17",
 "address": "Viðargøta 22"
+},
+"https://www.meklarin.fo/ogn/matr-nr-122a-strendur-hulkur-og-mogvabugar/": {
+"firstSeen": "2026-12-17",
+"seed": false,
+"prices": [
+[
+"2026-12-17",
+400000
+]
+],
+"img": "https://www.meklarin.fo/wp-content/uploads/2026/12/a01-1-800x450.jpg",
+"lastSeen": "2026-12-17",
+"address": ""
 }
 }

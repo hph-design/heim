@@ -1,15 +1,15 @@
 {
  "meklarin": {
   "ok": true,
-  "count": 51
+  "count": 52
  },
  "betriheim": {
   "ok": true,
   "count": 39
  },
  "skyn": {
-  "ok": false,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.skyn.fo', port=443): Max retries exceeded with url: /ognir-til-soelu (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.skyn.fo', port=443) at 0x7d4fcad2fd10>, 'Connection to www.skyn.fo timed out. (connect timeout=30)'))"
+  "ok": true,
+  "count": 57
  },
  "ogn": {
   "ok": true,
