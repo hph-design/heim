@@ -1,5 +1,5 @@
 2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG|bid|í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|1995000|22-12-2026 kl. 14:00|
-2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|775000|22-12-2026 kl. 15:00|
+2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|800000|22-12-2026 kl. 16:00|
 2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10100000|21-12-2026 kl. 13:00|
 2041|Eysturoy/Bryggjan_ibud_B3_3_Runavik/01_.png|sold|Bryggjan, íbúð B3.3|Runavík|108|0|3|2|2027|5395000|||
 2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1150000|21-12-2026 kl. 16:00|
