@@ -8,8 +8,8 @@
   "count": 37
  },
  "skyn": {
-  "ok": false,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.skyn.fo', port=443): Max retries exceeded with url: /ognir-til-soelu (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.skyn.fo', port=443) at 0x7fb47fd98080>, 'Connection to www.skyn.fo timed out. (connect timeout=30)'))"
+  "ok": true,
+  "count": 59
  },
  "ogn": {
   "ok": true,

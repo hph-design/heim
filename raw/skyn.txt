@@ -11,7 +11,7 @@
 2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|new|Lýðarsvegur 46A|Toftir|126|374|3|2|2026|3300000|||
 2057|Suduroy/Geilin_23_Vagur/01_.JPG|new|Geilin 23|Vágur|0|1053|0|0|0|170000|||
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg||Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
-2053|Eysturoy/Agnid_15_Nes/01.JPG|new|Agnið 15|Nes|82|0|2|1|2026|2800000|||
+2053|Eysturoy/Agnid_15_Nes/01.JPG||Agnið 15|Nes|82|0|2|1|2026|2800000|||
 2051|Nordstreymoy/A_Heygnum_5_Kvivik/01.JPG||Á Heygnum 5|Kvívík|277|531|5|2|2004|3690000|||
 2052|Sudurstreymoy/Torshavn/Undir_Graasteini_61/01.JPG||undir Gráasteini 61|Tórshavn|168|302|4|2|2000|4995000|||
 2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG||Skákið 2|Rituvík|260|622|3|2|1984|3250000|||
@@ -57,4 +57,3 @@
 2043|Eysturoy/Eysturi_i_Tuni_9_Eidi/01.JPG|sold|Eysturi í Túni 9|Eiði|136|69|2|3|1890|1795000|||
 2044|Eysturoy/Selvindisvegur_9_Strendur/01.JPG|sold|Selvindisvegur 9|Strendur|146|432|2|3|1926|1895000|||
 2024|Sudurstreymoy/Torshavn/Flatnagerdi_23_Torshavn/01.JPG|sold|Flatnagerði 23|Tórshavn|226|500|5|2|2000|4995000|||
-2038|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_16C_Hoyvik/01.JPG|sold|Karlamagnusarbreyt 16C|Hoyvík|65|0|2|1|2020|2800000|||
