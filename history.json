@@ -3978,5 +3978,31 @@
 "lastSeen": "2026-12-22",
 "address": "Matr. nr. 10m",
 "soldSeen": "2026-12-22"
+},
+"https://www.betriheim.fo/heim-til-soelu/frodbiarvegur-94-frodba": {
+"firstSeen": "2026-12-22",
+"seed": false,
+"prices": [
+[
+"2026-12-22",
+2595000
+]
+],
+"img": "https://betriheim.cdn.fo/savn/jk2bb5zv/1.jpg?width=400&height=233&rmode=max&quality=50&s=11rA-LW5WVWphKeFi1RlRCZTCc5bbUUdsAiH64ew1r3C6lynVa2RDYv6M6w_tHKXmGNg6LyASNfIFvYxhQanNL8trKfccIZgtOPUtau7d50NdUjJUz_0wCAY",
+"lastSeen": "2026-12-22",
+"address": "Froðbiarvegur 94"
+},
+"https://www.betriheim.fo/heim-til-soelu/uttaragerd-10-skalavik": {
+"firstSeen": "2026-12-22",
+"seed": false,
+"prices": [
+[
+"2026-12-22",
+147407
+]
+],
+"img": "https://betriheim.cdn.fo/savn/vnanynsy/1.jpg?width=400&height=233&rmode=max&quality=50&s=1x8xKltgMjXZDYA1Apl_gofwtMvAlaKIBU1TCncgGx1Ye1pZ3LzgwzXGtlyQ3VWuup6WoCVzkpziGCMwtjX-8ah8YUFnMfnn0KRBkGn2NHKqAHNmUo3argxYS",
+"lastSeen": "2026-12-22",
+"address": "Uttaragerð 10"
 }
 }
