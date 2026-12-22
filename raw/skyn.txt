@@ -1,14 +1,16 @@
-2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG|bid|í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|1995000|22-12-2026 kl. 14:00|
-2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|800000|22-12-2026 kl. 16:00|
-2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10100000|21-12-2026 kl. 13:00|
+2010|Nordstreymoy/Brekkugerdi_20_Hosvik/01.JPG|sold|Brekkugerði 20|Hósvík|211|466|5|2|2010|4300000|||
+2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG|sold|í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|||
+2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1350000|28-12-2026 kl. 14:00|
+2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|850000|28-12-2026 kl. 12:00|
+1752|Suduroy/vid_kykslid_4_vagur/01.jpg|bid|Við Kykslið 4|Vágur|90|0|2|1|2016|1850000|1750000|28-12-2026 kl. 12:00|
+1978|Eysturoy/Matr_nr_70r_Oyri/1.JPG|sold|Matr.nr. 70r Oyri|Oyrarbakki|0|505|0|0|0|249975|||
+2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|bid|Lýðarsvegur 46B|Toftir|126|374|3|2|2026|3300000|3300000|23-12-2026 kl. 12:30|
+2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10200000|23-12-2026 kl. 12:00|
 2041|Eysturoy/Bryggjan_ibud_B3_3_Runavik/01_.png|sold|Bryggjan, íbúð B3.3|Runavík|108|0|3|2|2027|5395000|||
-2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1150000|21-12-2026 kl. 16:00|
 2064|Eysturoy/Bryggjan_ibud_B3_1_Runavik/10_2.png|sold|Bryggjan, íbúð B3.1|Runavík|108|0|3|2|2027|5395000|||
 2065|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.1|Runavík|77|0|3|1|2027|3795000|||
-2060|Suduroy/matr_nr_177c_Hvalba/01.JPG|bid|Matr.nr. 177c Hvalba|Hvalba|0|240|0|0|0|20000|27000|21-12-2026 kl. 12:00|
 2066|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.3|Runavík|77|0|3|1|2027|3795000|||
 2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|sold|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|||
-2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|new|Lýðarsvegur 46A|Toftir|126|374|3|2|2026|3300000|||
 2057|Suduroy/Geilin_23_Vagur/01_.JPG|new|Geilin 23|Vágur|0|1053|0|0|0|170000|||
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg||Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
 2053|Eysturoy/Agnid_15_Nes/01.JPG||Agnið 15|Nes|82|0|2|1|2026|2800000|||
@@ -24,9 +26,7 @@
 1959|Sandoy-og-Skuvoy/Heimasandsvegur_117_Sandur/01.JPG||Heimasandsvegur 117|Sandur|267|618|9|3|1830|3300000|||
 2035|Sudurstreymoy/Torshavn/Granagota_24/01.JPG||Granagøta 24|Tórshavn|216|390|3|2|1984|4900000|||
 2019|Sandoy-og-Skuvoy/Heimasandsvegur_80_Sandur/01.JPG||Heimasandsvegur 80|Sandur|256|489|4|3|1956|2600000|||
-2010|Nordstreymoy/Brekkugerdi_20_Hosvik/01.JPG||Brekkugerði 20|Hósvík|211|466|5|2|2010|4300000|||
 2033|Sudurstreymoy/Argir/matr_nr_250a_Argir/01.JPG||Matr.nr. 250a Kirkjubøur-Argir|Argir|0|0|0|0|0|2800000|||
-2015|Vagar/i_geilini_6_sorvagur/01.jpg|expired|í Geilini 6|Sørvágur|177|728|3|3|1928|1900000|1400000||
 2025|Eysturoy/Matr_nr_82_Selatrad/01.JPG||Matr.nr. 82 Selatrað|Selatrað|0|0|0|0|0|700000|||
 2021|Nordoyggjar/matr_nr_51_69_89_96a_Kunoy/01.JPEG||Matr.nr. 69 (festibræv), 89, 96a & 51|Kunoy|0|0|0|0|0|895000|||
 2022|Sudurstreymoy/Torshavn/Brattabrekka_16_torshavn/01.JPG||Brattabrekka 16|Tórshavn|173|451|6|3|1950|6895000|||
@@ -35,9 +35,7 @@
 1985|Sudurstreymoy/Torshavn/Undir_Kerjum_2/01.JPG||Undir Kerjum 2|Tórshavn|214|1950|2|1|1964|9895000|||
 1992|Suduroy/Torvheyggjur18_Frodba/01A.JPG||Torvheyggjur 18|Froðba|196|2100|5|2|1935|2600000|||
 1991|Nordoyggjar/Selheygsgota_18_Klaksvik/01.JPEG|expired|Selheygsgøta 18|Klaksvík|173|223|4|2|1950|2850000|2500000||
-1752|Suduroy/vid_kykslid_4_vagur/01.jpg||Við Kykslið 4|Vágur|90|0|2|1|2016|1850000|||
 1977|Eysturoy/Matr_nr_70q_Oyri/1.JPG|fixed|Matr.nr. 70q Oyri|Oyrarbakki|0|501|0|0|0|247995|||
-1978|Eysturoy/Matr_nr_70r_Oyri/1.JPG|fixed|Matr.nr. 70r Oyri|Oyrarbakki|0|505|0|0|0|249975|||
 1965|Suduroy/Matr_515_Vagur/01.JPG||Matr.nr. 515 Vágur|Vágur|0|9376|0|0|0|250000|||
 1956|Suduroy/matrnr_565aog565f_vagur/01.JPG||matr.nr. 565a & matr.nr. 565f Vágur|Vágur|0|13742|0|0|0|900000|||
 1943|Nordstreymoy/vid_Grastein_3_Hvalvik/01 (2).jpg|fixed|við Grástein 3|Hvalvík|0|611|0|0|0|302445|||
@@ -56,4 +54,3 @@
 2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|sold|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||
 2043|Eysturoy/Eysturi_i_Tuni_9_Eidi/01.JPG|sold|Eysturi í Túni 9|Eiði|136|69|2|3|1890|1795000|||
 2044|Eysturoy/Selvindisvegur_9_Strendur/01.JPG|sold|Selvindisvegur 9|Strendur|146|432|2|3|1926|1895000|||
-2024|Sudurstreymoy/Torshavn/Flatnagerdi_23_Torshavn/01.JPG|sold|Flatnagerði 23|Tórshavn|226|500|5|2|2000|4995000|||
