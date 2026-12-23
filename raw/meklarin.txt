@@ -1,5 +1,5 @@
 Streymoy suður|Sethús|2026/12/01-1-800x450.jpg|purkugerdi-9/|1985|Purkugerði 9|Tórshavn|3|534|168|0|0||4.800.000|4.600.000|1|29/12 kl. 12:00|0|
-Eysturoy|Vinnubygningur|2026/12/05-800x450.jpg|ennivegur-38/|1948|Ennivegur 38|Fuglafjørður||346 + 451|600|0|0||4.000.000|3.000.000|1|23/12 kl. 16:00|0|
+Eysturoy|Vinnubygningur|2026/12/05-800x450.jpg|ennivegur-38/|1948|Ennivegur 38|Fuglafjørður||346 + 451|600|0|0||4.000.000|3.000.000|0|23/12 kl. 16:00|1|
 Vágar|Sethús|2026/11/a-1-2-800x591.jpg|ovara-gerdisbrekka-11-sorvagur/|2004|Ovara Gerðisbrekka 11|Sørvágur|7|643|307|0|1||3.475.000|3.700.000|1|23/12 kl. 15:00|1|
 Eysturoy|Jørð|2026/12/a01-1-800x450.jpg|matr-nr-122a-strendur-hulkur-og-mogvabugar/||Matr.nr. 122a Strendur|Strendur||7.772||1|0||400.000||0||0|
 Suðuroy|Vinnubygningur|2026/12/a01-800x450.jpg|bryggjan-9/|Uml. 1988 og uml. 1994|Bryggjan 9|Vágur||460|460|1|0||1.500.000||0||0|
