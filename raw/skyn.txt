@@ -1,23 +1,23 @@
+2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|925000|29-12-2026 kl. 15:30|
+2030|Eysturoy/Hoganesvegur_25_Toftir/01.JPEG|bid|Høganesvegur 25|Toftir|313|845|5|3|1977|3100000|3000000|29-12-2026 kl. 16:00|
+2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10525000|29-12-2026 kl. 15:30|
+2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|sold|Lýðarsvegur 46B|Toftir|126|374|3|2|2026|3300000|||
+2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1350000|28-12-2026 kl. 14:00|
+1752|Suduroy/vid_kykslid_4_vagur/01.jpg|bid|Við Kykslið 4|Vágur|90|0|2|1|2016|1850000|1750000|28-12-2026 kl. 12:00|
 2010|Nordstreymoy/Brekkugerdi_20_Hosvik/01.JPG|sold|Brekkugerði 20|Hósvík|211|466|5|2|2010|4300000|||
 2049|Eysturoy/I_Toft_9_Soldarfjordur/01.JPEG|sold|í Toft 9|Søldarfjørður|203|583|6|3|1913|1995000|||
-2061|Suduroy/Biarvegur_87_Hvalba/01.JPG|bid|Bíarvegur 87|Hvalba|175|256|5|2|1970|1300000|1350000|28-12-2026 kl. 14:00|
-2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|850000|28-12-2026 kl. 12:00|
-1752|Suduroy/vid_kykslid_4_vagur/01.jpg|bid|Við Kykslið 4|Vágur|90|0|2|1|2016|1850000|1750000|28-12-2026 kl. 12:00|
 1978|Eysturoy/Matr_nr_70r_Oyri/1.JPG|sold|Matr.nr. 70r Oyri|Oyrarbakki|0|505|0|0|0|249975|||
-2063|Eysturoy/Lydarsvegur_46A_Toftir/01.JPEG|bid|Lýðarsvegur 46B|Toftir|126|374|3|2|2026|3300000|3300000|23-12-2026 kl. 12:30|
-2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10200000|23-12-2026 kl. 12:00|
 2041|Eysturoy/Bryggjan_ibud_B3_3_Runavik/01_.png|sold|Bryggjan, íbúð B3.3|Runavík|108|0|3|2|2027|5395000|||
 2064|Eysturoy/Bryggjan_ibud_B3_1_Runavik/10_2.png|sold|Bryggjan, íbúð B3.1|Runavík|108|0|3|2|2027|5395000|||
 2065|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.1|Runavík|77|0|3|1|2027|3795000|||
 2066|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.3|Runavík|77|0|3|1|2027|3795000|||
 2046|Sudurstreymoy/Hoyvik/Karlamagnusarbreyt_6B_2_1_Hoyvik/01.JPG|sold|Karlamagnusarbreyt 6B, 2.1|Hoyvík|96|0|3|1|2022|4400000|||
-2057|Suduroy/Geilin_23_Vagur/01_.JPG|new|Geilin 23|Vágur|0|1053|0|0|0|170000|||
+2057|Suduroy/Geilin_23_Vagur/01_.JPG||Geilin 23|Vágur|0|1053|0|0|0|170000|||
 2055|Eysturoy/Tollaksgota 27_ Nordragota/01.jpeg||Tollaksgøta 27|Norðragøta|500|824|0|2|2016|6995000|||
 2053|Eysturoy/Agnid_15_Nes/01.JPG||Agnið 15|Nes|82|0|2|1|2026|2800000|||
 2051|Nordstreymoy/A_Heygnum_5_Kvivik/01.JPG||Á Heygnum 5|Kvívík|277|531|5|2|2004|3690000|||
 2052|Sudurstreymoy/Torshavn/Undir_Graasteini_61/01.JPG||undir Gráasteini 61|Tórshavn|168|302|4|2|2000|4995000|||
 2017|Eysturoy/Skakid_2_Rituvik/01 (2).JPG||Skákið 2|Rituvík|260|622|3|2|1984|3250000|||
-2030|Eysturoy/Hoganesvegur_25_Toftir/01.JPEG||Høganesvegur 25|Toftir|313|845|5|3|1977|3100000|||
 2048|Nordoyggjar/Undir_Brunni_47_Klaksvik/01.JPG||Undir Brúnni 47|Klaksvík|236|504|3|2|2019|5995000|||
 2020|Sudurstreymoy/Torshavn/Brunagota_7_Torshavn/01.JPG|expired|Brúnagøta 7|Tórshavn|216|505|6|2|1986|4295000|3700000||
 2045|Eysturoy/Bryggjan_Vinnuhøli_lon_1_Runavík/01_.jpeg||Bryggjan, vinnuhøli í lon 1|Runavík|253|0|0|1|2027|4495000|||
@@ -53,4 +53,3 @@
 1806|Eysturoy/rituvikarvegur_87_rituvik/01.JPEG||Rituvíkarvegur 87|Rituvík|950|1400|0|1|0|4195000|||
 2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|sold|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||
 2043|Eysturoy/Eysturi_i_Tuni_9_Eidi/01.JPG|sold|Eysturi í Túni 9|Eiði|136|69|2|3|1890|1795000|||
-2044|Eysturoy/Selvindisvegur_9_Strendur/01.JPG|sold|Selvindisvegur 9|Strendur|146|432|2|3|1926|1895000|||
