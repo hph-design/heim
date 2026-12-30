@@ -1,4 +1,4 @@
-2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10650000|04-01-2027 kl. 16:00|
+2056|Sudurstreymoy/Torshavn/Niels_Finsens_gota_32/01.JPG|bid|Niels Finsens gøta 32|Tórshavn|502|428|0|4|1930|9895000|10705000|05-01-2027 kl. 16:00|
 2062|Suduroy/Sevmyri_44_Tvoroyri/01.JPG|bid|Sevmýri 44|Tvøroyri|288|2235|3|2|1980|500000|950000|08-01-2027 kl. 16:00|
 2069|Suduroy/Eidisvegur_6_Vagur/01.jpg|new|Eiðisvegur 6|Vágur|153|236|4|3|1931|1295000|||við tilmelding mikudagin 06. januar
 2030|Eysturoy/Hoganesvegur_25_Toftir/01.JPEG|sold|Høganesvegur 25|Toftir|313|845|5|3|1977|3100000|||
