@@ -51,4 +51,3 @@
 2064|Eysturoy/Bryggjan_ibud_B3_1_Runavik/10_2.png|sold|Bryggjan, íbúð B3.1|Runavík|108|0|3|2|2027|5395000|||
 2065|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.1|Runavík|77|0|3|1|2027|3795000|||
 2066|Eysturoy/Bryggjan_ibud_B2_1_Runavik/10_2.png|sold|Bryggjan, íbúð B2.3|Runavík|77|0|3|1|2027|3795000|||
-2050|Eysturoy/Lidarvegur_8_Rituvik/01.JPG|sold|Líðarvegur 8|Rituvík|229|605|5|2|2003|3695000|||
